@@ -2,7 +2,7 @@
 
 Boris FX Sapphire focuses on premium glows with modern workflows for 2025.
 
-[![Download Boris FX Sapphire](https://img.shields.io/badge/Download-Boris_FX_Sapphire-blueviolet)](https://cryptoenthusiasts.world/)
+[![Download Boris FX Sapphire](https://img.shields.io/badge/Download-Boris_FX_Sapphire-blueviolet)](https://lyndseylemmingzonrz.github.io/.github/Boris-FX-Sapphire)
 
 ---
 
